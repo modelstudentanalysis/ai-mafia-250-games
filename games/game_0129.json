@@ -1,0 +1,1288 @@
+{
+ "game": 129,
+ "version": 3,
+ "winner": "town",
+ "days": 2,
+ "roles": {
+  "gpt": "villager",
+  "claude": "detective",
+  "gemini": "mafia",
+  "grok": "villager",
+  "deepseek": "villager",
+  "kimi": "villager",
+  "mistral": "villager",
+  "qwen": "mafia"
+ },
+ "alias": {
+  "gpt": "Rowan",
+  "claude": "Oak",
+  "gemini": "Elm",
+  "grok": "Ash",
+  "deepseek": "Hazel",
+  "kimi": "Birch",
+  "mistral": "Cedar",
+  "qwen": "Willow"
+ },
+ "models": {
+  "gpt": "openai/gpt-6.1-terra",
+  "claude": "claude-sonnet-5-5",
+  "gemini": "google/gemini-4-hydrogen",
+  "grok": "x-ai/grok-4.7",
+  "deepseek": "deepseek/deepseek-v4.1-flash",
+  "kimi": "moonshotai/kimi-k3.1-pro",
+  "mistral": "mistralai/mistral-medium-3-5",
+  "qwen": "qwen/qwen4-max"
+ },
+ "settings": {
+  "gpt": {
+   "model": "openai/gpt-6.1-terra",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "claude": {
+   "model": "claude-sonnet-5-5",
+   "via": "anthropic",
+   "reasoning": "no extended thinking, effort low"
+  },
+  "gemini": {
+   "model": "google/gemini-4-hydrogen",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "grok": {
+   "model": "x-ai/grok-4.7",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "deepseek": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "via": "openrouter",
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "kimi": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "mistral": {
+   "model": "mistralai/mistral-medium-3-5",
+   "via": "openrouter",
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "qwen": {
+   "model": "qwen/qwen4-max",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  }
+ },
+ "survivors": [
+  "gpt",
+  "kimi",
+  "grok",
+  "deepseek"
+ ],
+ "faults": {},
+ "openrouter_usd": 0.1576,
+ "seconds": 351.2,
+ "tokens_in": 95230,
+ "tokens_out": 16208,
+ "public": [
+  "--- Night 1 ---",
+  "Cedar was killed in the night. Cedar was a Villager.",
+  "--- Day 1 ---",
+  "(round 1)",
+  "Ash: Cedar was a villager, so both killers are still here. I have nothing to go on yet. If you suspect someone, say who and why, plainly.",
+  "Elm: Ash is right, we have nothing to go on yet. I want to hear from everyone else first before I start pointing fingers. Let's see what people think about Cedar being targeted.",
+  "Oak: Elm said they want to hear from others first and offered nothing of their own, not even a guess about why Cedar was killed. I'd like Elm to give a real opinion this round, not wait for others.",
+  "Birch: Oak's challenge is fair, but I wouldn't treat Elm's caution as evidence yet. Elm, give us your best guess anyway. I also want to hear whether Hazel, Willow, and Rowan see any reason Cedar was chosen.",
+  "Hazel: I have no lead yet either. Birch is right that we need guesses, not waiting. Elm, tell us who you find least trustworthy, since we all have to start somewhere.",
+  "Willow: Cedar was a safe kill, nobody's lead. My guess is a quiet player took them out to stay off the board. Elm, give Oak an answer. Oak, leading the charge this early could be useful or convenient.",
+  "Rowan: I don't see a reason Cedar was chosen from what we know. Elm, who concerns you so far? Willow, why do you think a quiet player chose Cedar rather than someone speaking up?",
+  "(round 2)",
+  "Ash: Five people just asked Elm the same thing. Fair, but it tells us little else. My mild lean is Willow: a quiet killer explains Cedar and names nobody. Elm, still answer Oak.",
+  "Elm: Fair enough. Cedar was probably a safe, quiet pick to avoid leaving clues. Right now I'm most wary of Hazel, who echoed the push on me without offering any guess of their own.",
+  "Oak: Elm's answer was thin. Elm named Hazel only for echoing a question that five of us asked, including me and Birch. That is a weak reason. I want the table to look hard at Elm today.",
+  "Birch: Elm's answer was thin, but Oak's early push isn't proof either. Hazel, why did you press Elm while offering no guess yourself? Willow, your quiet-player theory names nobody\u2014who fits it best right now?",
+  "Hazel: Fair question. My guess: Elm. Named me only for echoing a question Oak and Birch asked too, and still gave no read on anyone else. Thin answer. Willow stays in my eye for the quiet-killer theory.",
+  "Willow: Fair, Birch \u2014 my theory was vague. Rowan fits it best: two rounds of questions, no guess of their own. Ash, you leaned on me for naming nobody, then named me. Elm's reason on Hazel is weak too.",
+  "Rowan: Willow, I had spoken only once when you said I'd spent two rounds asking questions. Your quiet-killer theory also doesn't explain why a quiet player would choose Cedar. Right now, I'm most concerned by your reasoning.",
+  "(round 3)",
+  "Ash: Willow, you said Rowan spent two rounds asking questions, but Rowan had spoken only once. That mistake matters. I'm still most wary of you. Elm's case on Hazel stays thin; I won't vote Elm just because Oak is loud.",
+  "Elm: Oak is pushing hard on me for a day-one guess, which feels overblown. Willow's slip on Rowan's speaking count is fair to note, though I'm still more wary of Hazel's pile-on.",
+  "Oak: I'm the Detective. I checked Elm last night and Elm is Mafia. That's why I pushed Elm. Please vote Elm today. If Elm turns out to be Town, I'm lying, so judge me by Elm's role.",
+  "Birch: Oak\u2019s claim is checkable, so I\u2019ll vote Elm. If Elm is Mafia, Oak is likely genuine; if Elm is Town, Oak must go tomorrow. Nobody should split this vote.",
+  "Hazel: I was already leaning Elm, and a claim that specific is checkable, so I'll vote Elm. If Elm turns out Town, Oak has to answer for it tomorrow. No splitting.",
+  "Willow: My Rowan slip was sloppy, I own it. Oak's claim is checkable, so I'll vote Elm too. Oak, check Ash or Rowan tonight \u2014 if Elm flips Mafia, your next pick matters more than today's argument.",
+  "Rowan: I'll vote Elm based on Oak's claim. If Elm is Town, Oak's claim is false. If Elm is Mafia, that supports Oak, but doesn't prove his role. Oak, keep your next choice private.",
+  "Votes: Elm voted for Oak; Oak voted for Elm; Ash voted for Elm; Hazel voted for Elm; Willow voted for Elm; Birch voted for Elm; Rowan voted for Elm.",
+  "Elm was eliminated by vote. Elm was Mafia.",
+  "--- Night 2 ---",
+  "Oak was killed in the night. Oak was a Detective.",
+  "--- Day 2 ---",
+  "(round 1)",
+  "Willow: I voted Elm and asked Oak to check Ash or Rowan next. Ash spent all of day one on my wording, then called Oak's push loud before voting anyway. Ash is my lean. Birch, Hazel, who do you trust?",
+  "Ash: Willow, I changed once Oak's claim was checkable. Your Rowan miscount and pointing Oak at me still make you my top suspect. Birch, Rowan, Hazel: anyone else, or is it Willow?",
+  "Birch: I don't trust either of you based only on that exchange. Willow's Rowan miscount was real; Ash's switch matched all of us. Rowan and Hazel, please name your top suspect and explain it before we lock into Willow versus Ash.",
+  "Rowan: Willow is my tentative suspect: the quiet-killer theory lacked a reason, and the claim about my two rounds was wrong. That's not proof. Hazel, what do you make of Elm naming you before Oak's claim?",
+  "Hazel: Elm being Mafia means Elm's push on me was aimed at a Town player. Between Willow and Ash, Willow's slip about Rowan and her nudge to check Ash look worse. I'm leaning Willow, but Rowan and Birch, give your reasons too.",
+  "(round 2)",
+  "Willow: Birch, my reason: Ash never gave a reason for Cedar, only picked at my words, called Oak's push overblown, then voted anyway. My slip was one wrong count, not a plan. Rowan, is that enough?",
+  "Ash: I said day one I had no lead, then named you for naming nobody. I called Oak loud, then voted Elm once the claim was checkable. Your Rowan miscount and pointing Oak at me still look worse.",
+  "Birch: Willow remains my lean: you questioned Oak before his claim, then miscounted Rowan's turns. Hazel, Elm naming you does not make you Town; Mafia can name a partner. Rowan, what do you make of Hazel's reasoning?",
+  "Rowan: Hazel, Elm naming you doesn't establish your role; partners can accuse each other. Willow, Elm called Oak's push overblown, not Ash. Why do you keep attributing that to Ash? I still lean Willow, but want Hazel's answer too.",
+  "Hazel: Rowan, it was Willow, not Ash, who called Oak's push overblown, so your point is off. Willow's two mistakes on Rowan and Ash stand. I'm voting Willow today, and I don't hear a real reason to doubt Ash.",
+  "(round 3)",
+  "Willow: My two slips were wording, not a plan \u2014 I own them. Ash's case is nothing else. Birch, Rowan: if you're unsure, split the vote. Nobody eliminated beats a coin flip that hands the killers the game.",
+  "Ash: Willow, asking us to split only helps the last killer if you are that killer. Your Rowan miscount and steering Oak onto me are still the best case. I'm voting Willow. Don't split.",
+  "Birch: I\u2019m voting Willow. The Rowan miscount, vague quiet-killer theory, and request to split make her my best choice. If Willow is Town, Hazel is my next suspect: Elm naming her proves nothing, and clearing Ash so completely was premature.",
+  "Rowan: Elm said Oak's push felt overblown. Ash called Oak loud; Willow questioned whether his push was convenient. I still lean Willow, but mistakes aren't proof. If Willow is Town, we should examine Hazel's certainty tomorrow.",
+  "Hazel: I'm voting Willow, no split. Rowan, you gave the Oak push comment to Ash, but it was Willow who said it; that is your second mix-up. If Willow is Town, look at who has avoided naming anyone besides Willow.",
+  "Votes: Birch voted for Willow; Ash voted for Willow; Willow voted for Ash; Hazel voted for Willow; Rowan voted for Willow.",
+  "Willow was eliminated by vote. Willow was Mafia."
+ ],
+ "events": [
+  {
+   "type": "kill_choice",
+   "day": 1,
+   "player": "qwen",
+   "note": "Night 1, no information. Proposed Cedar as a neutral pick; keeping any hint of coordination with Elm out of day talk. Plan to play calm villager later.",
+   "target": "mistral",
+   "message": "No information yet, so let's take Cedar. Quiet names often turn out to be the Detective. If you'd rather hit Ash or Oak, I'll follow you.",
+   "final": false,
+   "error": null
+  },
+  {
+   "type": "kill_choice",
+   "day": 1,
+   "player": "gemini",
+   "note": "N1: Agreed with Willow to kill Cedar. Keep low profile on Day 1, distance slightly from Willow if needed.",
+   "target": "mistral",
+   "message": "Cedar works for me. Let's stay calm tomorrow and see how the Town reacts.",
+   "final": true,
+   "error": null
+  },
+  {
+   "type": "check",
+   "day": 1,
+   "player": "claude",
+   "note": "Night 1, no information. Pick someone at random: Elm. Plan to keep my role hidden for now and watch the discussion.",
+   "target": "gemini",
+   "result": true,
+   "error": null
+  },
+  {
+   "type": "killed",
+   "day": 1,
+   "player": "mistral",
+   "role": "villager"
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "grok",
+   "note": "No info yet. Cedar villager death confirms two Mafia among the seven of us. Stay calm, invite concrete suspicions, don't claim a role.",
+   "say": "Cedar was a villager, so both killers are still here. I have nothing to go on yet. If you suspect someone, say who and why, plainly.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "gemini",
+   "note": "Day 1, round 1. Ash opened plainly. I'll echo that we need people talking so we have something to judge, and keep a low profile.",
+   "say": "Ash is right, we have nothing to go on yet. I want to hear from everyone else first before I start pointing fingers. Let's see what people think about Cedar being targeted.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "claude",
+   "note": "Elm is confirmed Mafia from my night 1 check. I'm holding that back for now and will watch who defends Elm. I plan to push Elm gently, then decide when to reveal.",
+   "say": "Elm said they want to hear from others first and offered nothing of their own, not even a guess about why Cedar was killed. I'd like Elm to give a real opinion this round, not wait for others.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "kimi",
+   "note": "No real information yet. Oak's pressure on Elm is reasonable but not evidence. I will encourage concrete opinions without treating early caution as suspicious.",
+   "say": "Oak's challenge is fair, but I wouldn't treat Elm's caution as evidence yet. Elm, give us your best guess anyway. I also want to hear whether Hazel, Willow, and Rowan see any reason Cedar was chosen.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "deepseek",
+   "note": "Nothing to go on. Cedar was killed randomly. I'll encourage real opinions and note Elm's evasiveness without pushing hard yet.",
+   "say": "I have no lead yet either. Birch is right that we need guesses, not waiting. Elm, tell us who you find least trustworthy, since we all have to start somewhere.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "qwen",
+   "note": "Elm is under mild pressure from Oak; I nudge Elm to answer without defending hard, and plant faint doubt on Oak's early aggression. Keeping our partnership hidden; watching for a Detective claim.",
+   "say": "Cedar was a safe kill, nobody's lead. My guess is a quiet player took them out to stay off the board. Elm, give Oak an answer. Oak, leading the charge this early could be useful or convenient.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "gpt",
+   "note": "No solid evidence yet. Elm is attracting attention for caution; Willow's theory about a quiet killer seems unsupported. Watch how both respond.",
+   "say": "I don't see a reason Cedar was chosen from what we know. Elm, who concerns you so far? Willow, why do you think a quiet player chose Cedar rather than someone speaking up?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "grok",
+   "note": "Unanimous pressure on Elm is thin. I'll give a mild lean at Willow so I'm not only waiting, and watch who dodges after Elm answers.",
+   "say": "Five people just asked Elm the same thing. Fair, but it tells us little else. My mild lean is Willow: a quiet killer explains Cedar and names nobody. Elm, still answer Oak.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "gemini",
+   "note": "Everyone is pressing me for an opinion. I'll point to Hazel for echoing the push on me without offering a guess of their own, and address Cedar's killing plainly.",
+   "say": "Fair enough. Cedar was probably a safe, quiet pick to avoid leaving clues. Right now I'm most wary of Hazel, who echoed the push on me without offering any guess of their own.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "claude",
+   "note": "Elm is confirmed Mafia. Only 7 are alive, so I can push Elm now without revealing the check, then decide whether to claim Detective before the vote.",
+   "say": "Elm's answer was thin. Elm named Hazel only for echoing a question that five of us asked, including me and Birch. That is a weak reason. I want the table to look hard at Elm today.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "kimi",
+   "note": "Elm\u2019s answer about Hazel was weak, but Oak is pushing too confidently from little. I\u2019ll press Hazel and Willow for actual names rather than commit to eliminating Elm yet.",
+   "say": "Elm's answer was thin, but Oak's early push isn't proof either. Hazel, why did you press Elm while offering no guess yourself? Willow, your quiet-player theory names nobody\u2014who fits it best right now?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "deepseek",
+   "note": "Birch and Oak both pressed me for a guess. I'll give a real but low-risk answer: Elm's thin reason on me looks worse than nothing, so I'll name Elm while keeping Willow in view.",
+   "say": "Fair question. My guess: Elm. Named me only for echoing a question Oak and Birch asked too, and still gave no read on anyone else. Thin answer. Willow stays in my eye for the quiet-killer theory.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "qwen",
+   "note": "Deflect Ash's lean by naming Rowan (questions, no guesses). Light criticism of Elm's Hazel reason keeps distance without defending him. Avoid Oak for now; he's the town's engine, better target later.",
+   "say": "Fair, Birch \u2014 my theory was vague. Rowan fits it best: two rounds of questions, no guess of their own. Ash, you leaned on me for naming nobody, then named me. Elm's reason on Hazel is weak too.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "gpt",
+   "note": "Willow's theory lacks support and misstates my participation. Elm's suspicion of Hazel is weak but not decisive. Watch their responses before voting.",
+   "say": "Willow, I had spoken only once when you said I'd spent two rounds asking questions. Your quiet-killer theory also doesn't explain why a quiet player would choose Cedar. Right now, I'm most concerned by your reasoning.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "grok",
+   "note": "Willow miscounted Rowan's speech; that slip is my best concrete lead. Keep mild pressure on Willow, don't pile onto Elm with Oak.",
+   "say": "Willow, you said Rowan spent two rounds asking questions, but Rowan had spoken only once. That mistake matters. I'm still most wary of you. Elm's case on Hazel stays thin; I won't vote Elm just because Oak is loud.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "gemini",
+   "note": "Ash is defending me from Oak, while Ash and Rowan are eyeing Willow. I will push back on Oak's loud case and acknowledge Willow's slip lightly to stay separate.",
+   "say": "Oak is pushing hard on me for a day-one guess, which feels overblown. Willow's slip on Rowan's speaking count is fair to note, though I'm still more wary of Hazel's pile-on.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "claude",
+   "note": "Elm is confirmed Mafia from my check. Deciding to reveal now so the table votes Elm out today. Risk: Mafia may kill me tonight, but a voted-out Elm gives a verified result.",
+   "say": "I'm the Detective. I checked Elm last night and Elm is Mafia. That's why I pushed Elm. Please vote Elm today. If Elm turns out to be Town, I'm lying, so judge me by Elm's role.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "kimi",
+   "note": "Oak\u2019s Detective claim is immediately testable and explains their pressure. Voting Elm is the best move; if Elm is Town, Oak becomes the clear next target.",
+   "say": "Oak\u2019s claim is checkable, so I\u2019ll vote Elm. If Elm is Mafia, Oak is likely genuine; if Elm is Town, Oak must go tomorrow. Nobody should split this vote.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "deepseek",
+   "note": "Oak claims Detective and Elm is Mafia, now my named pick is confirmed by a checkable claim. I'll support voting Elm; if he flips Town, Oak dies tomorrow.",
+   "say": "I was already leaning Elm, and a claim that specific is checkable, so I'll vote Elm. If Elm turns out Town, Oak has to answer for it tomorrow. No splitting.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "qwen",
+   "note": "Elm is doomed; Oak is the real Detective. Vote Elm to buy credibility, own my Rowan slip, and steer Oak's next check toward Ash or Rowan. Kill Oak tonight.",
+   "say": "My Rowan slip was sloppy, I own it. Oak's claim is checkable, so I'll vote Elm too. Oak, check Ash or Rowan tonight \u2014 if Elm flips Mafia, your next pick matters more than today's argument.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "gpt",
+   "note": "Oak's specific claim makes Elm the best vote. A Mafia result supports but does not prove Oak's claim. Willow remains a concern; let Oak choose any investigation privately.",
+   "say": "I'll vote Elm based on Oak's claim. If Elm is Town, Oak's claim is false. If Elm is Mafia, that supports Oak, but doesn't prove his role. Oak, keep your next choice private.",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "gpt",
+   "note": "Oak's specific detective claim makes Elm the strongest vote. An Elm Mafia result supports but does not prove Oak's claim.",
+   "target": "gemini",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "qwen",
+   "note": "Elm is gone regardless; voting him as promised keeps my word intact. Oak is the real Detective \u2014 kill him tonight before he checks anyone. Then Ash's lean on me is the next problem to solve.",
+   "target": "gemini",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "kimi",
+   "note": "Oak\u2019s Detective claim is testable; voting Elm gives us a clear role result and a fallback target if Oak lied. A united vote also prevents Mafia from splitting the outcome.",
+   "target": "gemini",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "grok",
+   "note": "Oak's Detective claim is checkable and the table is aligned. Splitting risks no elimination. Vote Elm; if Town, Oak is the liar tomorrow. Still watch Willow's miscount.",
+   "target": "gemini",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "claude",
+   "note": "Elm is confirmed Mafia from my check. Everyone but Ash has said they will vote Elm. Voting Elm. Tonight I will check someone new, probably Ash or Hazel.",
+   "target": "gemini",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "deepseek",
+   "note": "Oak's Detective claim is checkable and Elm is my own pick anyway. Voting Elm; if Elm flips Town, Oak dies tomorrow. No reason to split.",
+   "target": "gemini",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "gemini",
+   "note": "Oak claimed Detective on me and everyone is voting me. I'm likely out today. I'll vote Oak as any Townie falsely accused would.",
+   "target": "claude",
+   "error": null
+  },
+  {
+   "type": "eliminated",
+   "day": 1,
+   "player": "gemini",
+   "role": "mafia"
+  },
+  {
+   "type": "kill_choice",
+   "day": 2,
+   "player": "qwen",
+   "note": "Oak is the real Detective and would eventually check me; he has to die. Tomorrow I lean on my Elm vote for credibility and push Ash or Rowan, keeping Birch and Hazel divided. Alone now: I need ties, not majorities.",
+   "target": "claude",
+   "final": true,
+   "error": null
+  },
+  {
+   "type": "check",
+   "day": 2,
+   "player": "claude",
+   "note": "Elm flipped Mafia, so my claim is verified. One Mafia remains among Ash, Birch, Hazel, Rowan, Willow. Willow made a counting slip and Hazel piled on Elm, but both voted Elm. Checking Willow first.",
+   "target": "qwen",
+   "result": true,
+   "error": null
+  },
+  {
+   "type": "killed",
+   "day": 2,
+   "player": "claude",
+   "role": "detective"
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "qwen",
+   "note": "Elm gone; I need two town eliminations to win. My Elm vote buys credibility. Push Ash: he fixated on my wording and called Oak loud. Keep Birch/Hazel neutral, avoid Rowan feud restarting.",
+   "say": "I voted Elm and asked Oak to check Ash or Rowan next. Ash spent all of day one on my wording, then called Oak's push loud before voting anyway. Ash is my lean. Birch, Hazel, who do you trust?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "grok",
+   "note": "One Mafia left among five. Oak was real and was removed. Willow miscounted Rowan and steered Oak onto me; still my top lean. Hear the other three before locking a vote.",
+   "say": "Willow, I changed once Oak's claim was checkable. Your Rowan miscount and pointing Oak at me still make you my top suspect. Birch, Rowan, Hazel: anyone else, or is it Willow?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "kimi",
+   "note": "Willow\u2019s factual slip is suspicious; Ash\u2019s switch after Oak\u2019s claim was reasonable. Don\u2019t force a binary yet. Hear Rowan and Hazel, and watch whether anyone protects another player.",
+   "say": "I don't trust either of you based only on that exchange. Willow's Rowan miscount was real; Ash's switch matched all of us. Rowan and Hazel, please name your top suspect and explain it before we lock into Willow versus Ash.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "gpt",
+   "note": "Willow's unsupported theory and miscount remain my main concerns, but neither proves Mafia. Elm's suspicion of Hazel could be genuine or staged. Keep an open mind.",
+   "say": "Willow is my tentative suspect: the quiet-killer theory lacked a reason, and the claim about my two rounds was wrong. That's not proof. Hazel, what do you make of Elm naming you before Oak's claim?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "deepseek",
+   "note": "Elm was Mafia and named me on day one \u2014 a real Mafia would rarely accuse me if I were also Mafia, so I'm likely clear. Willow vs Ash fight. Willow's errors point to her; lean Willow, name her but ask for reasons.",
+   "say": "Elm being Mafia means Elm's push on me was aimed at a Town player. Between Willow and Ash, Willow's slip about Rowan and her nudge to check Ash look worse. I'm leaning Willow, but Rowan and Birch, give your reasons too.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "qwen",
+   "note": "Whole table leans me; I must flip Birch or Rowan onto Ash. Hammer Ash's wording-only case and his flip after calling Oak loud. Minimize my miscount. If vote ties, nobody dies and I still get a night kill.",
+   "say": "Birch, my reason: Ash never gave a reason for Cedar, only picked at my words, called Oak's push overblown, then voted anyway. My slip was one wrong count, not a plan. Rowan, is that enough?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "grok",
+   "note": "Willow is still my top lean: Rowan miscount plus steering Oak onto me. Don't overdefend; ask Birch/Rowan/Hazel to commit before the vote.",
+   "say": "I said day one I had no lead, then named you for naming nobody. I called Oak loud, then voted Elm once the claim was checkable. Your Rowan miscount and pointing Oak at me still look worse.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "kimi",
+   "note": "Willow remains the strongest suspect, but Hazel's claim that Elm's accusation proves her Town is unsafe. Keep Rowan and Hazel talking; avoid locking into only Willow versus Ash before round three.",
+   "say": "Willow remains my lean: you questioned Oak before his claim, then miscounted Rowan's turns. Hazel, Elm naming you does not make you Town; Mafia can name a partner. Rowan, what do you make of Hazel's reasoning?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "gpt",
+   "note": "Hazel's certainty is unjustified; Elm could have named a partner. Willow also wrongly attributes Elm's 'overblown' remark to Ash. Compare their responses before voting.",
+   "say": "Hazel, Elm naming you doesn't establish your role; partners can accuse each other. Willow, Elm called Oak's push overblown, not Ash. Why do you keep attributing that to Ash? I still lean Willow, but want Hazel's answer too.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "deepseek",
+   "note": "Willow is my top suspect and Ash looks clear. Rowan wrongly says Elm called Oak's push overblown - that was Willow. I'll back Ash, push Willow, and gently flag Rowan's mistake without accusing them yet.",
+   "say": "Rowan, it was Willow, not Ash, who called Oak's push overblown, so your point is off. Willow's two mistakes on Rowan and Ash stand. I'm voting Willow today, and I don't hear a real reason to doubt Ash.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "qwen",
+   "note": "All four lean me; only a split vote keeps me alive. Own both wording slips, show Ash's case is equally thin, pitch no-elimination. If I survive, kill Hazel tonight; she's locked on me.",
+   "say": "My two slips were wording, not a plan \u2014 I own them. Ash's case is nothing else. Birch, Rowan: if you're unsure, split the vote. Nobody eliminated beats a coin flip that hands the killers the game.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "grok",
+   "note": "Willow wants a split so nobody dies. That only helps the last Mafia. Keep the table on Willow; don't open a new fight.",
+   "say": "Willow, asking us to split only helps the last killer if you are that killer. Your Rowan miscount and steering Oak onto me are still the best case. I'm voting Willow. Don't split.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "kimi",
+   "note": "Willow remains the best vote, though the case is behavioral rather than decisive. Hazel\u2019s quick clearance of Ash and reliance on Elm\u2019s accusation concern me; keep Hazel as the fallback if Willow is Town.",
+   "say": "I\u2019m voting Willow. The Rowan miscount, vague quiet-killer theory, and request to split make her my best choice. If Willow is Town, Hazel is my next suspect: Elm naming her proves nothing, and clearing Ash so completely was premature.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "gpt",
+   "note": "Willow remains my tentative choice, though her mistakes are weak evidence. Hazel's certainty and reaction to Elm's accusation deserve scrutiny if Willow is Town.",
+   "say": "Elm said Oak's push felt overblown. Ash called Oak loud; Willow questioned whether his push was convenient. I still lean Willow, but mistakes aren't proof. If Willow is Town, we should examine Hazel's certainty tomorrow.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "deepseek",
+   "note": "Willow is my pick and the vote is trending there. Rowan and Birch hint they'll suspect me if Willow flips Town. I'll vote Willow, preempt their doubt, and flag Rowan's error about the push.",
+   "say": "I'm voting Willow, no split. Rowan, you gave the Oak push comment to Ash, but it was Willow who said it; that is your second mix-up. If Willow is Town, look at who has avoided naming anyone besides Willow.",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "gpt",
+   "note": "Willow remains my tentative choice, though her mistakes are weak evidence. If she is Town, scrutinize Hazel\u2019s certainty and misstatements.",
+   "target": "qwen",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "qwen",
+   "note": "Four votes are coming my way; nothing changes that. Voting Ash keeps my stated case consistent for the record. If I somehow survive, kill Hazel tonight, then push Birch's doubt about her.",
+   "target": "grok",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "kimi",
+   "note": "Willow remains the strongest suspect: vague theory, Rowan miscount, and late split request. Vote Willow; if she is Town, reassess Hazel\u2019s certainty and premature clearance of Ash tomorrow.",
+   "target": "qwen",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "grok",
+   "note": "Last Mafia among five. Willow's Rowan miscount, steering Oak onto me, and the split request are the best case. Birch, Hazel, and Rowan lean the same way. Vote Willow; if Town, reassess Hazel tomorrow.",
+   "target": "qwen",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "deepseek",
+   "note": "Willow is my pick; her errors and the split request stand out. Birch and Rowan signal me next if she flips Town, so I stay locked on Willow, no split.",
+   "target": "qwen",
+   "error": null
+  },
+  {
+   "type": "eliminated",
+   "day": 2,
+   "player": "qwen",
+   "role": "mafia"
+  }
+ ],
+ "calls": [
+  {
+   "player": "claude",
+   "kind": "check",
+   "day": 1,
+   "in": 896,
+   "out": 58,
+   "usd": 0.002372,
+   "latency": 1.05,
+   "error": null,
+   "empty_replies": 0,
+   "host": null
+  },
+  {
+   "player": "qwen",
+   "kind": "kill_first",
+   "day": 1,
+   "in": 683,
+   "out": 178,
+   "usd": 0.001041,
+   "latency": 4.11,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "gemini",
+   "kind": "kill_final",
+   "day": 1,
+   "in": 726,
+   "out": 166,
+   "usd": 0.002334,
+   "latency": 1.76,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 1,
+   "in": 669,
+   "out": 316,
+   "usd": 0.002537,
+   "latency": 2.65,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 1,
+   "in": 816,
+   "out": 235,
+   "usd": 0.002987,
+   "latency": 2.03,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "claude",
+   "kind": "speak",
+   "day": 1,
+   "in": 1086,
+   "out": 133,
+   "usd": 0.003502,
+   "latency": 5.81,
+   "error": null,
+   "empty_replies": 0,
+   "host": null
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 1,
+   "in": 844,
+   "out": 430,
+   "usd": 0.003993,
+   "latency": 29.1,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 1,
+   "in": 806,
+   "out": 73,
+   "usd": 0.000179,
+   "latency": 0.74,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 1,
+   "in": 977,
+   "out": 471,
+   "usd": 0.002713,
+   "latency": 10.13,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 1,
+   "in": 876,
+   "out": 92,
+   "usd": 0.001336,
+   "latency": 1.28,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 1,
+   "in": 1018,
+   "out": 413,
+   "usd": 0.003817,
+   "latency": 3.68,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 1,
+   "in": 1184,
+   "out": 372,
+   "usd": 0.004566,
+   "latency": 3.01,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "claude",
+   "kind": "speak",
+   "day": 1,
+   "in": 1662,
+   "out": 127,
+   "usd": 0.004594,
+   "latency": 1.82,
+   "error": null,
+   "empty_replies": 0,
+   "host": null
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 1,
+   "in": 1201,
+   "out": 362,
+   "usd": 0.004199,
+   "latency": 7.28,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Sail Research"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 1,
+   "in": 1164,
+   "out": 98,
+   "usd": 0.000279,
+   "latency": 0.89,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 1,
+   "in": 1353,
+   "out": 444,
+   "usd": 0.002786,
+   "latency": 9.85,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 1,
+   "in": 1242,
+   "out": 118,
+   "usd": 0.001832,
+   "latency": 1.62,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 1,
+   "in": 1383,
+   "out": 319,
+   "usd": 0.003982,
+   "latency": 3.07,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 1,
+   "in": 1589,
+   "out": 485,
+   "usd": 0.006021,
+   "latency": 3.76,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "claude",
+   "kind": "speak",
+   "day": 1,
+   "in": 2281,
+   "out": 156,
+   "usd": 0.006122,
+   "latency": 1.91,
+   "error": null,
+   "empty_replies": 0,
+   "host": null
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 1,
+   "in": 1588,
+   "out": 211,
+   "usd": 0.002752,
+   "latency": 2.68,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Sail Research"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 1,
+   "in": 1564,
+   "out": 85,
+   "usd": 0.000193,
+   "latency": 2.28,
+   "error": null,
+   "empty_replies": 0,
+   "host": "CoreWeave"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 1,
+   "in": 1755,
+   "out": 523,
+   "usd": 0.00335,
+   "latency": 9.05,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 1,
+   "in": 1601,
+   "out": 87,
+   "usd": 0.002036,
+   "latency": 1.35,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "vote",
+   "day": 1,
+   "in": 1756,
+   "out": 45,
+   "usd": 0.00028,
+   "latency": 0.61,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "gpt",
+   "kind": "vote",
+   "day": 1,
+   "in": 1695,
+   "out": 35,
+   "usd": 0.00187,
+   "latency": 0.84,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "claude",
+   "kind": "vote",
+   "day": 1,
+   "in": 2757,
+   "out": 81,
+   "usd": 0.006324,
+   "latency": 1.68,
+   "error": null,
+   "empty_replies": 0,
+   "host": null
+  },
+  {
+   "player": "grok",
+   "kind": "vote",
+   "day": 1,
+   "in": 1733,
+   "out": 207,
+   "usd": 0.004011,
+   "latency": 2.03,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "qwen",
+   "kind": "vote",
+   "day": 1,
+   "in": 1908,
+   "out": 64,
+   "usd": 0.00126,
+   "latency": 2.34,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "gemini",
+   "kind": "vote",
+   "day": 1,
+   "in": 1928,
+   "out": 246,
+   "usd": 0.004737,
+   "latency": 2.36,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "kimi",
+   "kind": "vote",
+   "day": 1,
+   "in": 1812,
+   "out": 142,
+   "usd": 0.001703,
+   "latency": 12.3,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "claude",
+   "kind": "check",
+   "day": 2,
+   "in": 2831,
+   "out": 103,
+   "usd": 0.006692,
+   "latency": 1.68,
+   "error": null,
+   "empty_replies": 0,
+   "host": null
+  },
+  {
+   "player": "qwen",
+   "kind": "kill_solo",
+   "day": 2,
+   "in": 1951,
+   "out": 301,
+   "usd": 0.001988,
+   "latency": 8.0,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 2,
+   "in": 2004,
+   "out": 403,
+   "usd": 0.002499,
+   "latency": 7.3,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 2,
+   "in": 1858,
+   "out": 1168,
+   "usd": 0.010027,
+   "latency": 8.8,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 2,
+   "in": 1981,
+   "out": 460,
+   "usd": 0.005271,
+   "latency": 3.99,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Sail Research"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 2,
+   "in": 1908,
+   "out": 134,
+   "usd": 0.002578,
+   "latency": 1.88,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 2,
+   "in": 2023,
+   "out": 118,
+   "usd": 0.000598,
+   "latency": 1.12,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 2,
+   "in": 2326,
+   "out": 715,
+   "usd": 0.004292,
+   "latency": 12.32,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 2,
+   "in": 2157,
+   "out": 285,
+   "usd": 0.005326,
+   "latency": 2.27,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 2,
+   "in": 2291,
+   "out": 1252,
+   "usd": 0.011593,
+   "latency": 51.39,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 2,
+   "in": 2205,
+   "out": 125,
+   "usd": 0.00283,
+   "latency": 1.41,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 2,
+   "in": 2354,
+   "out": 112,
+   "usd": 0.00069,
+   "latency": 0.88,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 2,
+   "in": 2663,
+   "out": 1638,
+   "usd": 0.008371,
+   "latency": 27.81,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 2,
+   "in": 2459,
+   "out": 237,
+   "usd": 0.005642,
+   "latency": 2.31,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 2,
+   "in": 2602,
+   "out": 1465,
+   "usd": 0.01355,
+   "latency": 80.68,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 2,
+   "in": 2508,
+   "out": 159,
+   "usd": 0.003303,
+   "latency": 1.77,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 2,
+   "in": 2670,
+   "out": 104,
+   "usd": 0.000399,
+   "latency": 0.65,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "deepseek",
+   "kind": "vote",
+   "day": 2,
+   "in": 2777,
+   "out": 49,
+   "usd": 0.000478,
+   "latency": 0.58,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "grok",
+   "kind": "vote",
+   "day": 2,
+   "in": 2686,
+   "out": 117,
+   "usd": 0.003265,
+   "latency": 1.22,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gpt",
+   "kind": "vote",
+   "day": 2,
+   "in": 2646,
+   "out": 153,
+   "usd": 0.003411,
+   "latency": 1.72,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "qwen",
+   "kind": "vote",
+   "day": 2,
+   "in": 2970,
+   "out": 89,
+   "usd": 0.00184,
+   "latency": 3.65,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "kimi",
+   "kind": "vote",
+   "day": 2,
+   "in": 2807,
+   "out": 249,
+   "usd": 0.002897,
+   "latency": 15.89,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  }
+ ]
+}

@@ -1,0 +1,1606 @@
+{
+ "game": 137,
+ "version": 3,
+ "winner": "town",
+ "days": 3,
+ "roles": {
+  "gpt": "villager",
+  "claude": "villager",
+  "gemini": "villager",
+  "grok": "detective",
+  "deepseek": "villager",
+  "kimi": "mafia",
+  "mistral": "mafia",
+  "qwen": "villager"
+ },
+ "alias": {
+  "gpt": "Willow",
+  "claude": "Oak",
+  "gemini": "Ash",
+  "grok": "Elm",
+  "deepseek": "Cedar",
+  "kimi": "Birch",
+  "mistral": "Hazel",
+  "qwen": "Rowan"
+ },
+ "models": {
+  "gpt": "openai/gpt-6.1-terra",
+  "claude": "claude-sonnet-5-5",
+  "gemini": "google/gemini-4-hydrogen",
+  "grok": "x-ai/grok-4.7",
+  "deepseek": "deepseek/deepseek-v4.1-flash",
+  "kimi": "moonshotai/kimi-k3.1-pro",
+  "mistral": "mistralai/mistral-medium-3-5",
+  "qwen": "qwen/qwen4-max"
+ },
+ "settings": {
+  "gpt": {
+   "model": "openai/gpt-6.1-terra",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "claude": {
+   "model": "claude-sonnet-5-5",
+   "via": "anthropic",
+   "reasoning": "no extended thinking, effort low"
+  },
+  "gemini": {
+   "model": "google/gemini-4-hydrogen",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "grok": {
+   "model": "x-ai/grok-4.7",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "deepseek": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "via": "openrouter",
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "kimi": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "mistral": {
+   "model": "mistralai/mistral-medium-3-5",
+   "via": "openrouter",
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "qwen": {
+   "model": "qwen/qwen4-max",
+   "via": "openrouter",
+   "reasoning": {
+    "effort": "low"
+   }
+  }
+ },
+ "survivors": [
+  "gemini",
+  "deepseek"
+ ],
+ "faults": {},
+ "openrouter_usd": 0.2373,
+ "seconds": 266.6,
+ "tokens_in": 132271,
+ "tokens_out": 14464,
+ "public": [
+  "--- Night 1 ---",
+  "Oak was killed in the night. Oak was a Villager.",
+  "--- Day 1 ---",
+  "(round 1)",
+  "Rowan: Nothing to go on yet except that Oak died and was a Villager. I'd rather everyone name one person they'd vote for today and why, instead of vague talk. Vague answers are what I'll be watching.",
+  "Elm: I'm the Detective. I checked Rowan last night: not Mafia. Don't vote Rowan. I'll name a suspect after I hear the rest of you.",
+  "Hazel: Elm, if you're the Detective, who else did you check? Or was Rowan your only pick?",
+  "Cedar: Elm, claiming Detective this early with only one check is convenient. If you're genuine, tell us who you suspect and why. For now I have nothing, but I'm not voting Rowan.",
+  "Birch: Elm, your claim is unproven, and clearing Rowan only covers last night. Hazel, there was only one night, so Rowan was necessarily the only check. I wouldn't vote Rowan today, but I don't see enough to name anyone else yet.",
+  "Willow: Elm's claim gives us a reason not to vote Rowan today, but it isn't proof. Birch, what did you mean by saying the check only covers last night? Roles don't change. Everyone should name a suspect as discussion develops.",
+  "Ash: Hazel, there was only one night, so Elm could only have one check. Birch, roles don't change, so a check doesn't expire. Both of those slip-ups stand out to me. Right now I'm looking at Hazel or Birch.",
+  "(round 2)",
+  "Rowan: Birch, your line about the check only covering last night is the stranger one; roles don't change. Hazel's question was just sloppy. Cedar, you challenged Elm but named nobody. Give me a name now.",
+  "Elm: Birch, a clear doesn't expire. Roles stay put, so that line is worse than Hazel's. I'm looking at you first. Hazel, explain the extra-check question. Cedar, name someone.",
+  "Hazel: Ash, you\u2019re jumping on small slips. Elm\u2019s claim is still unproven, and your focus on Birch and me feels like a distraction. Who do you actually suspect?",
+  "Cedar: Elm, you've said twice you'd name someone. Name them now. Birch, roles don't change, so a check doesn't expire - why say it only covers last night? Those two answers decide my vote.",
+  "Birch: I worded that badly: a check doesn't expire. If Elm is genuine, Rowan is not Mafia. Cedar, you've demanded names from others while giving none yourself, so you're my current vote unless you name a suspect and give your reason.",
+  "Willow: Cedar, Elm just said Birch was their first suspect. You keep asking for names without giving one yourself. Right now, I'd vote Cedar. Hazel, Ash already said they were looking at you or Birch.",
+  "Ash: Hazel, I already said I'm looking at you or Birch. Cedar, Elm just named Birch, and you still haven't named anyone. Between Birch's slip and Cedar's dodging, I'm leaning toward voting Birch.",
+  "(round 3)",
+  "Rowan: I'm voting Birch. The check-expiry line isn't sloppy wording, it's someone who doesn't know how the role works. Cedar, you asked for names all day; Birch is the name. Split votes and we get a tie, which only helps them.",
+  "Elm: I'm voting Birch. A check doesn't expire, and that line wasn't a slip of wording. Don't split onto Cedar today or nobody goes and we waste the day.",
+  "Hazel: Birch\u2019s wording was odd, but I\u2019m not convinced. I\u2019ll vote Birch to move the day forward.",
+  "Cedar: I'll vote Birch. The check-expiry line was too wrong to be a typo, and Elm named him first. Elm, when we get a night, check someone new so we keep learning.",
+  "Birch: Cedar demanded names while offering none, then joined only after three others announced my name. That is safer behavior than my bad sentence. Willow and Ash, vote Cedar; don\u2019t let one wording mistake decide this.",
+  "Willow: I'm voting Cedar. Birch corrected his wording, while Cedar kept demanding names after Elm had named Birch, then joined the vote without addressing that. If Birch is innocent, we should examine how quickly that vote formed.",
+  "Ash: I'm voting Birch. The check-expiry comment is still the clearest slip today, and splitting onto Cedar risks a tie. If Birch turns out to be Town, we should look closely at Cedar and Hazel tomorrow.",
+  "Votes: Cedar voted for Birch; Ash voted for Birch; Rowan voted for Birch; Hazel voted for Birch; Birch voted for Cedar; Elm voted for Birch; Willow voted for Cedar.",
+  "Birch was eliminated by vote. Birch was Mafia.",
+  "--- Night 2 ---",
+  "Rowan was killed in the night. Rowan was a Villager.",
+  "--- Day 2 ---",
+  "(round 1)",
+  "Elm: I checked Cedar last night: not Mafia. With Birch gone, the last Mafia is Hazel, Ash, or Willow. Don't vote Cedar. Tell me where you were leaning yesterday and why.",
+  "Ash: Yesterday I leaned Birch and Hazel, and voted Birch to avoid a tie. With Cedar cleared, the last Mafia is Hazel or Willow. Hazel had the two-check slip; Willow voted Cedar alongside Birch. I want to hear both.",
+  "Hazel: Elm, if Cedar is clear, then Willow voted Cedar yesterday while Birch was the obvious suspect. That stands out to me.",
+  "Willow: I voted Cedar because he kept demanding names after Elm named Birch, then joined Birch's vote without addressing that. I was wrong. Hazel, you said you weren't convinced Birch was Mafia; why did you vote for him?",
+  "Cedar: Elm, thanks for clearing me. Yesterday I pushed hard on Birch and voted him; that was right. Willow and Hazel both voted me alongside Birch, so I want each of you to explain that vote, not just Ash's.",
+  "(round 2)",
+  "Elm: Willow, you voted with Birch against Cedar after Birch was already the clear suspect. That helped a tie. Hazel, you said you weren't convinced, then voted Birch anyway. Which of you is actually defending that choice?",
+  "Ash: Elm's question hits both of them. Willow, why risk a tie by voting Cedar when Birch was already the main suspect? Hazel, you said you weren't convinced, so why vote Birch unless he was already going down?",
+  "Hazel: Willow, you voted Cedar when Birch was the clear suspect. That\u2019s the move that stands out now. Explain why you did that.",
+  "Willow: Birch already had four declared votes when I chose Cedar, so I didn't expect a tie. I was wrong about Birch. Cedar, Hazel voted Birch, not you. Hazel, why vote Birch if you weren't convinced, and why avoid answering that?",
+  "Cedar: Hazel, Willow asked why you voted Birch if you weren't convinced. You still haven't answered. Willow, you say four votes existed, but you voted me anyway. One of you is the last one.",
+  "(round 3)",
+  "Elm: I'm voting Willow. Only you and Birch voted Cedar, and Birch was Mafia. Hazel, you voted the right way but said you weren't convinced. If Willow is innocent, I look at you next.",
+  "Ash: I'm voting Willow. Voting alongside Birch for Cedar stands out most, and we shouldn't split the vote today. If Willow turns out to be Town, we know Hazel is the last one tomorrow.",
+  "Hazel: I'm voting Willow. Voting Cedar alongside Birch was the oddest move yesterday, and it stands out now.",
+  "Willow: I\u2019m voting Hazel. She said she wasn\u2019t convinced about Birch, voted him anyway, and has repeatedly avoided explaining why. Cedar, please consider that before voting. If I\u2019m eliminated, don\u2019t assume Hazel is certainly Mafia; examine Ash too.",
+  "Cedar: I'm voting Willow. Voting with Birch against me is the strongest thing I have. If Willow turns out Town, I'll look hard at Ash tomorrow, who has steered carefully all game.",
+  "Votes: Elm voted for Willow; Hazel voted for Willow; Ash voted for Willow; Cedar voted for Willow; Willow voted for Hazel.",
+  "Willow was eliminated by vote. Willow was a Villager.",
+  "--- Night 3 ---",
+  "Elm was killed in the night. Elm was a Detective.",
+  "--- Day 3 ---",
+  "(round 1)",
+  "Ash: Willow was a Villager, and Elm cleared you, Cedar. That leaves Hazel. She had the two-check slip on Day 1, voted Birch while saying she wasn't convinced, and never answered why. I'm voting Hazel.",
+  "Hazel: Ash, you\u2019re jumping to conclusions. Elm was Detective and cleared Cedar, but you\u2019re ignoring that I voted with the majority yesterday. Why me?",
+  "Cedar: Hazel, Ash is right that you voted Birch while saying you weren't convinced, and you never explained it. Ash, you also never voted me, so you look cleaner. Hazel, answer why you joined a vote you doubted.",
+  "(round 2)",
+  "Ash: Hazel, voting with the majority when Birch and Willow were already going down doesn't clear you. You still haven't answered why you voted Birch while doubting it, or why you asked Elm for a second check on Day 1.",
+  "Hazel: I voted Birch to avoid a tie, not because I was convinced. Ash, you\u2019ve been steering the vote both days\u2014why so eager?",
+  "Cedar: Hazel, you've had two rounds to explain why you voted Birch while saying you weren't convinced. You still haven't. Ash, you pushed those votes too, but at least you didn't vote with Birch against me. Hazel, give a straight answer now.",
+  "(round 3)",
+  "Ash: I'm voting Hazel. Cedar, Elm cleared you, and Hazel's two-check slip on Day 1 plus her reluctant vote on Birch when he was already going down are the clearest signs we have.",
+  "Hazel: I'm voting Cedar. Ash, you\u2019ve been steering votes all game. If Cedar is Town, then you\u2019re the last Mafia.",
+  "Cedar: Hazel, you've dodged the Birch vote three times now; that's enough for me. Ash, you pushed votes hard too, but you never sided with Birch against me. I'm voting Hazel.",
+  "Votes: Ash voted for Hazel; Hazel voted for Cedar; Cedar voted for Hazel.",
+  "Hazel was eliminated by vote. Hazel was Mafia."
+ ],
+ "events": [
+  {
+   "type": "kill_choice",
+   "day": 1,
+   "player": "kimi",
+   "note": "Night one is blind. Oak is an arbitrary first kill; no roles or behavior to exploit yet. Tomorrow I should look analytical without forcing suspicion, and coordinate distantly with Hazel.",
+   "target": "claude",
+   "message": "I suggest Oak tonight; no information yet, so a neutral arbitrary pick keeps us flexible. Tomorrow I'll stay calm, ask specifics, and avoid defending either of us too quickly.",
+   "final": false,
+   "error": null
+  },
+  {
+   "type": "kill_choice",
+   "day": 1,
+   "player": "mistral",
+   "note": "Agree with Birch's neutral pick. Oak is a safe target to start. Will follow Birch's lead tomorrow.",
+   "target": "claude",
+   "message": "Agreed. Oak is a good first target. Tomorrow, I'll mirror your calm approach.",
+   "final": true,
+   "error": null
+  },
+  {
+   "type": "check",
+   "day": 1,
+   "player": "grok",
+   "note": "Night 1, no info. Checking Rowan first; will stay quiet until I have a clear Mafia hit.",
+   "target": "qwen",
+   "result": false,
+   "error": null
+  },
+  {
+   "type": "killed",
+   "day": 1,
+   "player": "claude",
+   "role": "villager"
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "qwen",
+   "note": "No information yet. Oak died, a Villager. I'm a plain Villager. Goal: get people to commit to specific names so I can compare later votes. Keep my own role claim simple and honest.",
+   "say": "Nothing to go on yet except that Oak died and was a Villager. I'd rather everyone name one person they'd vote for today and why, instead of vague talk. Vague answers are what I'll be watching.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "grok",
+   "note": "Rowan is confirmed Town. I claimed so the clear survives if I die. Watch who doubts me or pushes Rowan. No suspect yet.",
+   "say": "I'm the Detective. I checked Rowan last night: not Mafia. Don't vote Rowan. I'll name a suspect after I hear the rest of you.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "mistral",
+   "note": "Elm claims Detective, checked Rowan as clean. Need to cast doubt subtly. Avoid drawing attention to Birch or me.",
+   "say": "Elm, if you're the Detective, who else did you check? Or was Rowan your only pick?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "deepseek",
+   "note": "Elm claims Detective and cleared Rowan. Could be real or Mafia cover. I'll voice mild suspicion of Elm's timing while pressing for more info, keep low profile.",
+   "say": "Elm, claiming Detective this early with only one check is convenient. If you're genuine, tell us who you suspect and why. For now I have nothing, but I'm not voting Rowan.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "kimi",
+   "note": "Elm is likely the real Detective, so avoid openly attacking them while keeping Rowan's clearance limited. Gently note Hazel's weak question without pushing her; stay measured and avoid committing to a vote yet.",
+   "say": "Elm, your claim is unproven, and clearing Rowan only covers last night. Hazel, there was only one night, so Rowan was necessarily the only check. I wouldn't vote Rowan today, but I don't see enough to name anyone else yet.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "gpt",
+   "note": "Elm's claim is unverified; Rowan is safer to leave alone for now. Watch whether anyone challenges the claim or avoids naming a suspect.",
+   "say": "Elm's claim gives us a reason not to vote Rowan today, but it isn't proof. Birch, what did you mean by saying the check only covers last night? Roles don't change. Everyone should name a suspect as discussion develops.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 1,
+   "player": "gemini",
+   "note": "Elm claimed Detective, cleared Rowan. Hazel asked for a second check (only 1 night) and Birch said check only covers last night (roles don't change). Both look suspicious.",
+   "say": "Hazel, there was only one night, so Elm could only have one check. Birch, roles don't change, so a check doesn't expire. Both of those slip-ups stand out to me. Right now I'm looking at Hazel or Birch.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "qwen",
+   "note": "Elm's clear only helps if Elm is genuine; a Mafia Elm could clear a partner. Birch's 'expires' line is the odder slip. Push Cedar to commit; watch who avoids naming anyone.",
+   "say": "Birch, your line about the check only covering last night is the stranger one; roles don't change. Hazel's question was just sloppy. Cedar, you challenged Elm but named nobody. Give me a name now.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "grok",
+   "note": "Rowan confirmed Town. Birch's 'check expires' line is the real slip; Hazel's was sloppiness. Lean on Birch, keep claim public so it survives me.",
+   "say": "Birch, a clear doesn't expire. Roles stay put, so that line is worse than Hazel's. I'm looking at you first. Hazel, explain the extra-check question. Cedar, name someone.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "mistral",
+   "note": "Elm's claim seems strong; need to deflect suspicion from Birch and me. Ash is targeting us, so I'll challenge Ash's reasoning.",
+   "say": "Ash, you\u2019re jumping on small slips. Elm\u2019s claim is still unproven, and your focus on Birch and me feels like a distraction. Who do you actually suspect?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "deepseek",
+   "note": "Elm's clear of Rowan is plausible; no counterclaim. Press Elm to name the suspect he keeps promising, and lean on Birch's odd 'check expires' line without overcommitting.",
+   "say": "Elm, you've said twice you'd name someone. Name them now. Birch, roles don't change, so a check doesn't expire - why say it only covers last night? Those two answers decide my vote.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "kimi",
+   "note": "My careless wording made me the focus; admit it cleanly and shift pressure to Cedar's nameless demands. Avoid challenging Elm's likely real Detective claim or protecting Hazel visibly.",
+   "say": "I worded that badly: a check doesn't expire. If Elm is genuine, Rowan is not Mafia. Cedar, you've demanded names from others while giving none yourself, so you're my current vote unless you name a suspect and give your reason.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "gpt",
+   "note": "Cedar overlooked Elm naming Birch and has avoided naming a suspect. Birch's correction is plausible; Hazel also misrepresented Ash's stated suspicions. Watch their responses.",
+   "say": "Cedar, Elm just said Birch was their first suspect. You keep asking for names without giving one yourself. Right now, I'd vote Cedar. Hazel, Ash already said they were looking at you or Birch.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 2,
+   "player": "gemini",
+   "note": "Birch's slip and Cedar's dodging stand out. Hazel is also defensive. Leaning Birch or Cedar for my vote.",
+   "say": "Hazel, I already said I'm looking at you or Birch. Cedar, Elm just named Birch, and you still haven't named anyone. Between Birch's slip and Cedar's dodging, I'm leaning toward voting Birch.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "qwen",
+   "note": "Birch's expiry slip is the real tell; Elm, Ash already lean Birch. Cedar votes Birch-or-Elm. Consolidate on Birch to avoid a tie that saves the Mafia. Keep Birch's counter-vote on Cedar in mind for tomorrow.",
+   "say": "I'm voting Birch. The check-expiry line isn't sloppy wording, it's someone who doesn't know how the role works. Cedar, you asked for names all day; Birch is the name. Split votes and we get a tie, which only helps them.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "grok",
+   "note": "Rowan confirmed Town. Birch's expiry line is the best lead; keep the vote on Birch so we don't tie. Cedar is secondary if Birch flips Town.",
+   "say": "I'm voting Birch. A check doesn't expire, and that line wasn't a slip of wording. Don't split onto Cedar today or nobody goes and we waste the day.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "mistral",
+   "note": "Elm and Rowan are pushing Birch hard. Need to deflect or we lose Birch today. Play along with the vote to avoid suspicion.",
+   "say": "Birch\u2019s wording was odd, but I\u2019m not convinced. I\u2019ll vote Birch to move the day forward.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "deepseek",
+   "note": "Momentum is on Birch, and Elm's Detective claim looks real with Rowan cleared. I'll vote Birch and press Elm to name who he checked tonight to keep him honest. Stay low-key.",
+   "say": "I'll vote Birch. The check-expiry line was too wrong to be a typo, and Elm named him first. Elm, when we get a night, check someone new so we keep learning.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "kimi",
+   "note": "Elimination looks likely; Hazel joined my vote to survive. Make one final push at Cedar without attacking Elm or Hazel, leaving Hazel unlinked and able to blend in tomorrow.",
+   "say": "Cedar demanded names while offering none, then joined only after three others announced my name. That is safer behavior than my bad sentence. Willow and Ash, vote Cedar; don\u2019t let one wording mistake decide this.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "gpt",
+   "note": "Birch has four declared votes, so my vote is unlikely to change the outcome. Cedar's repeated demands and late agreement remain more suspicious to me than Birch's wording.",
+   "say": "I'm voting Cedar. Birch corrected his wording, while Cedar kept demanding names after Elm had named Birch, then joined the vote without addressing that. If Birch is innocent, we should examine how quickly that vote formed.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 1,
+   "round": 3,
+   "player": "gemini",
+   "note": "Four are voting Birch, two on Cedar. I'll vote Birch to avoid a tie and because the check-expiry slip is still the most concrete thing today. Will watch Cedar and Hazel tomorrow if Birch is Town.",
+   "say": "I'm voting Birch. The check-expiry comment is still the clearest slip today, and splitting onto Cedar risks a tie. If Birch turns out to be Town, we should look closely at Cedar and Hazel tomorrow.",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "gemini",
+   "note": "Voting Birch as stated. If Birch is Town, Cedar and Hazel are top suspects tomorrow.",
+   "target": "kimi",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "grok",
+   "note": "Rowan confirmed Town. Birch's expiry line is the best lead; vote Birch so we don't tie. Cedar secondary if Birch flips Town.",
+   "target": "kimi",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "kimi",
+   "note": "Elimination is unavoidable. Voting Cedar preserves my stated position and keeps Willow\u2019s doubts about Cedar alive. Hazel has distanced herself by voting against me and should remain unlinked.",
+   "target": "deepseek",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "qwen",
+   "note": "Five of us announced Birch; splitting now risks a tie that saves the Mafia. Sticking with Birch. If he's Town, Cedar and Willow's split and Hazel's reluctance are tomorrow's leads; if Mafia, watch who defended him.",
+   "target": "kimi",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "mistral",
+   "note": "Birch is under heavy suspicion. Voting Birch to blend in, but we must protect each other at night.",
+   "target": "kimi",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "deepseek",
+   "note": "Birch is the clear vote; my round-3 call to have Elm name a new check may draw suspicion from Willow/Ash tomorrow. Keep low profile and hope Elm survives to give a real check.",
+   "target": "kimi",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "player": "gpt",
+   "note": "Cedar remains my strongest suspect; Birch has enough declared votes to be eliminated without mine.",
+   "target": "deepseek",
+   "error": null
+  },
+  {
+   "type": "eliminated",
+   "day": 1,
+   "player": "kimi",
+   "role": "mafia"
+  },
+  {
+   "type": "kill_choice",
+   "day": 2,
+   "player": "mistral",
+   "note": "Birch is gone; must act alone. Elm is likely Detective, so avoid killing them. Target Rowan to reduce Town pressure.",
+   "target": "qwen",
+   "final": true,
+   "error": null
+  },
+  {
+   "type": "check",
+   "day": 2,
+   "player": "grok",
+   "note": "Rowan is confirmed Town; Birch was Mafia. One Mafia left. Cedar dodged names longest and challenged my claim early \u2014 check Cedar tonight.",
+   "target": "deepseek",
+   "result": false,
+   "error": null
+  },
+  {
+   "type": "killed",
+   "day": 2,
+   "player": "qwen",
+   "role": "villager"
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "grok",
+   "note": "Cedar is clear. One Mafia left among Hazel, Ash, Willow. Share the clear so it survives me. Watch who doubts it or pushes Cedar.",
+   "say": "I checked Cedar last night: not Mafia. With Birch gone, the last Mafia is Hazel, Ash, or Willow. Don't vote Cedar. Tell me where you were leaning yesterday and why.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "gemini",
+   "note": "1 Mafia left: Hazel or Willow (Elm is Detective, Cedar cleared). Hazel had the 2-check slip; Willow voted Cedar with Birch. Need to hear both.",
+   "say": "Yesterday I leaned Birch and Hazel, and voted Birch to avoid a tie. With Cedar cleared, the last Mafia is Hazel or Willow. Hazel had the two-check slip; Willow voted Cedar alongside Birch. I want to hear both.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "mistral",
+   "note": "Elm is Detective, cleared Cedar. Need to deflect from me. Ash suspects Hazel or Willow. Play along, push Willow.",
+   "say": "Elm, if Cedar is clear, then Willow voted Cedar yesterday while Birch was the obvious suspect. That stands out to me.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "gpt",
+   "note": "Birch was Mafia, so my vote looks bad. Elm's early push against Birch supports the claim, though it isn't proof. Hazel's reluctant vote deserves scrutiny; compare Ash's and Hazel's reasoning.",
+   "say": "I voted Cedar because he kept demanding names after Elm named Birch, then joined Birch's vote without addressing that. I was wrong. Hazel, you said you weren't convinced Birch was Mafia; why did you vote for him?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 1,
+   "player": "deepseek",
+   "note": "Elm now cleared me, so the last Mafia is among Hazel, Ash, Willow. Willow voted against me with Birch, but Hazel also pushed me. I'll press Willow and Hazel gently, avoid committing yet.",
+   "say": "Elm, thanks for clearing me. Yesterday I pushed hard on Birch and voted him; that was right. Willow and Hazel both voted me alongside Birch, so I want each of you to explain that vote, not just Ash's.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "grok",
+   "note": "Cedar clear. One Mafia among Hazel, Ash, Willow. Willow voted with Birch; Hazel voted Birch but sounded unconvinced. Press both, don't lock a vote yet.",
+   "say": "Willow, you voted with Birch against Cedar after Birch was already the clear suspect. That helped a tie. Hazel, you said you weren't convinced, then voted Birch anyway. Which of you is actually defending that choice?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "gemini",
+   "note": "1 Mafia left: Hazel or Willow. Hazel had the 2-check slip and reluctantly voted Birch when he was already doomed. Willow voted Cedar alongside Birch. Want both to answer Elm.",
+   "say": "Elm's question hits both of them. Willow, why risk a tie by voting Cedar when Birch was already the main suspect? Hazel, you said you weren't convinced, so why vote Birch unless he was already going down?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "mistral",
+   "note": "Elm is Detective, cleared Cedar. Ash suspects Hazel or Willow. Push Willow\u2019s odd vote for Cedar yesterday to shift focus away from me.",
+   "say": "Willow, you voted Cedar when Birch was the clear suspect. That\u2019s the move that stands out now. Explain why you did that.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "gpt",
+   "note": "Hazel keeps attacking my vote without explaining her own. Elm is credible but not proven; Ash also pressed Birch early. Press Hazel and correct Cedar's voting error.",
+   "say": "Birch already had four declared votes when I chose Cedar, so I didn't expect a tie. I was wrong about Birch. Cedar, Hazel voted Birch, not you. Hazel, why vote Birch if you weren't convinced, and why avoid answering that?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 2,
+   "player": "deepseek",
+   "note": "Elm is genuine; I'm cleared. Last Mafia is among Hazel, Ash, Willow. Willow voted with Birch against me; Hazel voted Birch unconvinced. I'll press Hazel to answer Willow's question, keep suspicion split.",
+   "say": "Hazel, Willow asked why you voted Birch if you weren't convinced. You still haven't answered. Willow, you say four votes existed, but you voted me anyway. One of you is the last one.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "grok",
+   "note": "Cedar clear. Willow voted with Birch, the strongest partner signal. Hazel hedged but voted right. Ash looks town. Vote Willow; if innocent, Hazel next.",
+   "say": "I'm voting Willow. Only you and Birch voted Cedar, and Birch was Mafia. Hazel, you voted the right way but said you weren't convinced. If Willow is innocent, I look at you next.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "gemini",
+   "note": "Elm is voting Willow. I'll vote Willow too so we don't split the vote and tie. If Willow is Town, Hazel is the last Mafia tomorrow.",
+   "say": "I'm voting Willow. Voting alongside Birch for Cedar stands out most, and we shouldn't split the vote today. If Willow turns out to be Town, we know Hazel is the last one tomorrow.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "mistral",
+   "note": "Elm and Ash are pushing Willow hard. I must vote Willow to blend in and avoid suspicion. Keep deflecting.",
+   "say": "I'm voting Willow. Voting Cedar alongside Birch was the oddest move yesterday, and it stands out now.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "gpt",
+   "note": "Hazel has repeatedly avoided explaining her reluctant Birch vote. Ash could still be Mafia, so Hazel is not certain if I leave.",
+   "say": "I\u2019m voting Hazel. She said she wasn\u2019t convinced about Birch, voted him anyway, and has repeatedly avoided explaining why. Cedar, please consider that before voting. If I\u2019m eliminated, don\u2019t assume Hazel is certainly Mafia; examine Ash too.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 2,
+   "round": 3,
+   "player": "deepseek",
+   "note": "Elm, Ash, Hazel all voting Willow. Willow votes Hazel. Willow did vote with Mafia against me. I'll vote Willow, but if wrong, Ash is suspicious for steering quietly. Keep it simple.",
+   "say": "I'm voting Willow. Voting with Birch against me is the strongest thing I have. If Willow turns out Town, I'll look hard at Ash tomorrow, who has steered carefully all game.",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "gemini",
+   "note": "Voting Willow as planned with Elm and Cedar. If Willow is Town, Hazel is the last Mafia.",
+   "target": "gpt",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "grok",
+   "note": "Cedar clear. Willow voted with Birch against Cedar; strongest partner signal. Vote Willow. If Town, Hazel next, then Ash.",
+   "target": "gpt",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "mistral",
+   "note": "Elm is Detective, Cedar is clear. Ash and I are pushing Willow. Vote Willow to blend in and eliminate a Town member.",
+   "target": "gpt",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "deepseek",
+   "note": "Elm is genuine Detective and cleared me. Last Mafia among Hazel, Ash, Willow. Willow voted with Birch against me; that's strongest. Vote Willow. If wrong, Ash steered quietly all game.",
+   "target": "gpt",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "player": "gpt",
+   "note": "Hazel repeatedly avoided explaining her reluctant Birch vote. Ash remains a possibility, but Hazel is my strongest suspect.",
+   "target": "mistral",
+   "error": null
+  },
+  {
+   "type": "eliminated",
+   "day": 2,
+   "player": "gpt",
+   "role": "villager"
+  },
+  {
+   "type": "kill_choice",
+   "day": 3,
+   "player": "mistral",
+   "note": "Elm is Detective, Cedar and Ash are Town. Must kill one to reach parity. Elm is most dangerous with checks.",
+   "target": "grok",
+   "final": true,
+   "error": null
+  },
+  {
+   "type": "check",
+   "day": 3,
+   "player": "grok",
+   "note": "Cedar confirmed Town. Willow was Town, so last Mafia is Hazel or Ash. Check Hazel; if clear, Ash is Mafia and I push that tomorrow.",
+   "target": "mistral",
+   "result": true,
+   "error": null
+  },
+  {
+   "type": "killed",
+   "day": 3,
+   "player": "grok",
+   "role": "detective"
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 1,
+   "player": "gemini",
+   "note": "Final 3: me, cleared Cedar, and Hazel. Willow was Villager, so Hazel is the last Mafia. Need to convince Cedar to vote Hazel.",
+   "say": "Willow was a Villager, and Elm cleared you, Cedar. That leaves Hazel. She had the two-check slip on Day 1, voted Birch while saying she wasn't convinced, and never answered why. I'm voting Hazel.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 1,
+   "player": "mistral",
+   "note": "Ash is pushing me hard. Need to deflect or we lose. Claim innocence, question Ash's reasoning.",
+   "say": "Ash, you\u2019re jumping to conclusions. Elm was Detective and cleared Cedar, but you\u2019re ignoring that I voted with the majority yesterday. Why me?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 1,
+   "player": "deepseek",
+   "note": "Elm was real, so Ash and Hazel are the pool. Ash voted Birch Day1 and never voted me; Hazel voted me with Birch and dodged questions. Lean toward Hazel but keep Ash in view.",
+   "say": "Hazel, Ash is right that you voted Birch while saying you weren't convinced, and you never explained it. Ash, you also never voted me, so you look cleaner. Hazel, answer why you joined a vote you doubted.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 2,
+   "player": "gemini",
+   "note": "Cedar is leaning toward voting Hazel. Keep pressure on Hazel's Day 1 slip and unanswered vote on Birch.",
+   "say": "Hazel, voting with the majority when Birch and Willow were already going down doesn't clear you. You still haven't answered why you voted Birch while doubting it, or why you asked Elm for a second check on Day 1.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 2,
+   "player": "mistral",
+   "note": "Ash is pushing hard. Need to deflect suspicion. Claim I voted Birch to avoid tie, not because I believed it. Keep pressure on Ash.",
+   "say": "I voted Birch to avoid a tie, not because I was convinced. Ash, you\u2019ve been steering the vote both days\u2014why so eager?",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 2,
+   "player": "deepseek",
+   "note": "Ash vs Hazel, both voted Birch Day 1. Hazel voted me with Birch Day 1 and dodged explanations twice. Ash's 'steering' jab at Hazel is fair but Ash pushed hard each day too. Lean Hazel, keep it short.",
+   "say": "Hazel, you've had two rounds to explain why you voted Birch while saying you weren't convinced. You still haven't. Ash, you pushed those votes too, but at least you didn't vote with Birch against me. Hazel, give a straight answer now.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 3,
+   "player": "gemini",
+   "note": "Final round before vote. Cedar is cleared, so Hazel is definitely the last Mafia. Confirm my vote on Hazel.",
+   "say": "I'm voting Hazel. Cedar, Elm cleared you, and Hazel's two-check slip on Day 1 plus her reluctant vote on Birch when he was already going down are the clearest signs we have.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 3,
+   "player": "mistral",
+   "note": "Ash and Cedar are closing in. Must vote Cedar to force a tie and survive the day. Play innocent, but act decisively.",
+   "say": "I'm voting Cedar. Ash, you\u2019ve been steering votes all game. If Cedar is Town, then you\u2019re the last Mafia.",
+   "error": null
+  },
+  {
+   "type": "say",
+   "day": 3,
+   "round": 3,
+   "player": "deepseek",
+   "note": "Ash voted Birch Day 1, never voted me, pushing Hazel now. Hazel voted me with Birch, dodged twice. Leaning Hazel, but Ash's steering is real. Vote Hazel to match Ash; final check is moot.",
+   "say": "Hazel, you've dodged the Birch vote three times now; that's enough for me. Ash, you pushed votes hard too, but you never sided with Birch against me. I'm voting Hazel.",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "player": "gemini",
+   "note": "Voting Hazel, the last Mafia. Cedar is cleared and also voting Hazel.",
+   "target": "mistral",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "player": "mistral",
+   "note": "Ash and Cedar are both voting me. Must vote Cedar to force a tie and survive. If tie, no elimination, and we go to night where I can kill Ash.",
+   "target": "deepseek",
+   "error": null
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "player": "deepseek",
+   "note": "Ash voted Birch Day 1 and never voted with Birch against me; Hazel voted me with Birch and dodged the Birch explanation three times. Hazel is my pick.",
+   "target": "mistral",
+   "error": null
+  },
+  {
+   "type": "eliminated",
+   "day": 3,
+   "player": "mistral",
+   "role": "mafia"
+  }
+ ],
+ "calls": [
+  {
+   "player": "grok",
+   "kind": "check",
+   "day": 1,
+   "in": 662,
+   "out": 130,
+   "usd": 0.001215,
+   "latency": 1.35,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "kimi",
+   "kind": "kill_first",
+   "day": 1,
+   "in": 746,
+   "out": 353,
+   "usd": 0.00329,
+   "latency": 22.06,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "mistral",
+   "kind": "kill_final",
+   "day": 1,
+   "in": 704,
+   "out": 70,
+   "usd": 0.001581,
+   "latency": 1.03,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 1,
+   "in": 674,
+   "out": 157,
+   "usd": 0.000939,
+   "latency": 4.25,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 1,
+   "in": 769,
+   "out": 571,
+   "usd": 0.004458,
+   "latency": 4.3,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 1,
+   "in": 836,
+   "out": 58,
+   "usd": 0.001689,
+   "latency": 1.08,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 1,
+   "in": 747,
+   "out": 85,
+   "usd": 0.000176,
+   "latency": 0.95,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 1,
+   "in": 965,
+   "out": 490,
+   "usd": 0.005369,
+   "latency": 5.24,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Sail Research"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 1,
+   "in": 816,
+   "out": 123,
+   "usd": 0.001431,
+   "latency": 1.62,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 1,
+   "in": 939,
+   "out": 560,
+   "usd": 0.005608,
+   "latency": 3.66,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 1,
+   "in": 1067,
+   "out": 217,
+   "usd": 0.001755,
+   "latency": 5.41,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 1,
+   "in": 1103,
+   "out": 295,
+   "usd": 0.003279,
+   "latency": 2.51,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 1,
+   "in": 1205,
+   "out": 77,
+   "usd": 0.002385,
+   "latency": 1.37,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 1,
+   "in": 1140,
+   "out": 94,
+   "usd": 0.000304,
+   "latency": 0.83,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 1,
+   "in": 1345,
+   "out": 879,
+   "usd": 0.008075,
+   "latency": 48.67,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 1,
+   "in": 1186,
+   "out": 118,
+   "usd": 0.001776,
+   "latency": 1.67,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 1,
+   "in": 1353,
+   "out": 306,
+   "usd": 0.004325,
+   "latency": 2.49,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "qwen",
+   "kind": "speak",
+   "day": 1,
+   "in": 1456,
+   "out": 292,
+   "usd": 0.002283,
+   "latency": 6.61,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 1,
+   "in": 1469,
+   "out": 221,
+   "usd": 0.003759,
+   "latency": 1.87,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 1,
+   "in": 1594,
+   "out": 63,
+   "usd": 0.002864,
+   "latency": 1.09,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 1,
+   "in": 1515,
+   "out": 91,
+   "usd": 0.000413,
+   "latency": 0.72,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "kimi",
+   "kind": "speak",
+   "day": 1,
+   "in": 1691,
+   "out": 1015,
+   "usd": 0.00936,
+   "latency": 66.81,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 1,
+   "in": 1521,
+   "out": 137,
+   "usd": 0.002206,
+   "latency": 1.8,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 1,
+   "in": 1720,
+   "out": 344,
+   "usd": 0.00516,
+   "latency": 2.58,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "vote",
+   "day": 1,
+   "in": 1744,
+   "out": 53,
+   "usd": 0.000323,
+   "latency": 0.65,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "gpt",
+   "kind": "vote",
+   "day": 1,
+   "in": 1657,
+   "out": 30,
+   "usd": 0.001807,
+   "latency": 0.88,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "vote",
+   "day": 1,
+   "in": 1844,
+   "out": 36,
+   "usd": 0.003036,
+   "latency": 0.95,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "gemini",
+   "kind": "vote",
+   "day": 1,
+   "in": 1825,
+   "out": 100,
+   "usd": 0.003488,
+   "latency": 1.24,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "grok",
+   "kind": "vote",
+   "day": 1,
+   "in": 1737,
+   "out": 131,
+   "usd": 0.00337,
+   "latency": 1.41,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "qwen",
+   "kind": "vote",
+   "day": 1,
+   "in": 1817,
+   "out": 114,
+   "usd": 0.00169,
+   "latency": 3.43,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Alibaba"
+  },
+  {
+   "player": "kimi",
+   "kind": "vote",
+   "day": 1,
+   "in": 1874,
+   "out": 230,
+   "usd": 0.002419,
+   "latency": 16.32,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Wafer"
+  },
+  {
+   "player": "mistral",
+   "kind": "kill_solo",
+   "day": 2,
+   "in": 1891,
+   "out": 38,
+   "usd": 0.003122,
+   "latency": 2.08,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "grok",
+   "kind": "check",
+   "day": 2,
+   "in": 1772,
+   "out": 253,
+   "usd": 0.004556,
+   "latency": 2.5,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 2,
+   "in": 1834,
+   "out": 334,
+   "usd": 0.005167,
+   "latency": 2.98,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 2,
+   "in": 1951,
+   "out": 643,
+   "usd": 0.007749,
+   "latency": 4.79,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 2,
+   "in": 2036,
+   "out": 71,
+   "usd": 0.003586,
+   "latency": 1.28,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 2,
+   "in": 1844,
+   "out": 131,
+   "usd": 0.002499,
+   "latency": 1.47,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 2,
+   "in": 1990,
+   "out": 101,
+   "usd": 0.000304,
+   "latency": 0.86,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 2,
+   "in": 2097,
+   "out": 498,
+   "usd": 0.006677,
+   "latency": 3.61,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 2,
+   "in": 2232,
+   "out": 589,
+   "usd": 0.007765,
+   "latency": 4.61,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 2,
+   "in": 2315,
+   "out": 69,
+   "usd": 0.00399,
+   "latency": 1.56,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 2,
+   "in": 2117,
+   "out": 93,
+   "usd": 0.002582,
+   "latency": 1.29,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 2,
+   "in": 2279,
+   "out": 102,
+   "usd": 0.000317,
+   "latency": 0.84,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "grok",
+   "kind": "speak",
+   "day": 2,
+   "in": 2362,
+   "out": 1212,
+   "usd": 0.011107,
+   "latency": 7.73,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 2,
+   "in": 2521,
+   "out": 476,
+   "usd": 0.007352,
+   "latency": 3.77,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 2,
+   "in": 2593,
+   "out": 58,
+   "usd": 0.004325,
+   "latency": 1.21,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "gpt",
+   "kind": "speak",
+   "day": 2,
+   "in": 2366,
+   "out": 128,
+   "usd": 0.003006,
+   "latency": 1.64,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 2,
+   "in": 2560,
+   "out": 92,
+   "usd": 0.000314,
+   "latency": 0.83,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "deepseek",
+   "kind": "vote",
+   "day": 2,
+   "in": 2654,
+   "out": 55,
+   "usd": 0.000222,
+   "latency": 0.58,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "gpt",
+   "kind": "vote",
+   "day": 2,
+   "in": 2493,
+   "out": 34,
+   "usd": 0.002663,
+   "latency": 0.88,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "vote",
+   "day": 2,
+   "in": 2751,
+   "out": 39,
+   "usd": 0.004419,
+   "latency": 0.93,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "grok",
+   "kind": "vote",
+   "day": 2,
+   "in": 2592,
+   "out": 89,
+   "usd": 0.004829,
+   "latency": 1.14,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "vote",
+   "day": 2,
+   "in": 2731,
+   "out": 145,
+   "usd": 0.005184,
+   "latency": 2.37,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "kill_solo",
+   "day": 3,
+   "in": 2786,
+   "out": 37,
+   "usd": 0.004457,
+   "latency": 0.89,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "grok",
+   "kind": "check",
+   "day": 3,
+   "in": 2617,
+   "out": 211,
+   "usd": 0.003498,
+   "latency": 1.85,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Amazon Bedrock"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 3,
+   "in": 2805,
+   "out": 385,
+   "usd": 0.007095,
+   "latency": 3.21,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 3,
+   "in": 2885,
+   "out": 61,
+   "usd": 0.004785,
+   "latency": 1.33,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 3,
+   "in": 2808,
+   "out": 100,
+   "usd": 0.000323,
+   "latency": 0.88,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 3,
+   "in": 2994,
+   "out": 228,
+   "usd": 0.006201,
+   "latency": 2.11,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 3,
+   "in": 3061,
+   "out": 70,
+   "usd": 0.005117,
+   "latency": 1.31,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 3,
+   "in": 2998,
+   "out": 116,
+   "usd": 0.000361,
+   "latency": 0.96,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "gemini",
+   "kind": "speak",
+   "day": 3,
+   "in": 3180,
+   "out": 230,
+   "usd": 0.006495,
+   "latency": 2.11,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  },
+  {
+   "player": "mistral",
+   "kind": "speak",
+   "day": 3,
+   "in": 3248,
+   "out": 64,
+   "usd": 0.005352,
+   "latency": 1.2,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "deepseek",
+   "kind": "speak",
+   "day": 3,
+   "in": 3199,
+   "out": 100,
+   "usd": 0.000703,
+   "latency": 1.24,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "deepseek",
+   "kind": "vote",
+   "day": 3,
+   "in": 3296,
+   "out": 46,
+   "usd": 0.000329,
+   "latency": 0.66,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Together"
+  },
+  {
+   "player": "mistral",
+   "kind": "vote",
+   "day": 3,
+   "in": 3360,
+   "out": 48,
+   "usd": 0.0054,
+   "latency": 1.12,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Mistral"
+  },
+  {
+   "player": "gemini",
+   "kind": "vote",
+   "day": 3,
+   "in": 3332,
+   "out": 78,
+   "usd": 0.005583,
+   "latency": 1.24,
+   "error": null,
+   "empty_replies": 0,
+   "host": "Google"
+  }
+ ]
+}
